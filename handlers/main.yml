@@ -1,0 +1,5 @@
+---
+# handlers file for httpd-role
+
+- name: Restart httpd
+  service: name="{{ svc }}" state=restarted 
